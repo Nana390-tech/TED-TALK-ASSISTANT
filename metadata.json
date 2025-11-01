@@ -1,0 +1,5 @@
+{
+  "name": "ESL TED Talk Assistant",
+  "description": "An AI-powered assistant to help B1-B2 English learners craft compelling TED-style talks from either a simple idea or their own draft parts, with optional slide and visual generation.",
+  "requestFramePermissions": []
+}
